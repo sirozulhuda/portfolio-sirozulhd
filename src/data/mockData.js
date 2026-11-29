@@ -7,7 +7,7 @@ export const heroData = {
     "Mengubah data kompleks menjadi wawasan bisnis yang tepat guna dan solusi berbasis AI untuk memecahkan masalah nyata.",
   ctaPrimary: "Lihat Portofolio",
   ctaSecondary: "Hubungi Saya",
-  profileImage: "../../public/img/hero-img.jpeg",
+  profileImage: "/img/hero-img.jpeg",
 };
 // ---- ABOUT SECTION ----
 export const aboutData = {
@@ -20,7 +20,7 @@ export const aboutData = {
     "Git",
     "Data Studio (Looker)"
   ],
-  profileImage: "../../public/img/about-img.jpeg",
+  profileImage: "/img/about-img.jpeg",
 };
 
 // ---- EXPERIENCE SECTION ----
@@ -52,7 +52,7 @@ export const projectsData = [
     title: "Website Landing Page Rumah Makan Lestari",
     description:
       "Membangun landing page responsif untuk Rumah Makan Lestari guna memperkenalkan profil usaha, menu andalan, serta informasi lokasi dan kontak secara jelas.",
-    image: "../../public/img/porto1.png",
+    image: "/img/porto1.png",
     techStack: ["React.js", "Node.js", "Tailwind CSS"],
     githubUrl: "https://github.com/sirozulhuda/rm_lestari",
     liveUrl: "https://rm-lestari.vercel.app/",
@@ -62,7 +62,7 @@ export const projectsData = [
     title: "Dashboard Penjualan (Google Looker Studio)",
     description:
       "Merancang dashboard penjualan interaktif menggunakan Google Looker Studio untuk memantau performa transaksi, tren penjualan, dan kontribusi produk secara visual.",
-    image: "../../public/img/porto2.png",
+    image: "/img/porto2.png",
     techStack: ["Data Studio (Looker)", "Microsoft Excel"],
     githubUrl: "#",
     liveUrl: "https://datastudio.google.com/reporting/23656196-fb8d-4ce5-a5ca-8a04563fa277/page/vY7CG",
@@ -72,7 +72,7 @@ export const projectsData = [
     title: "Publikasi Artikel Ilmiah SINTA 3",
     description:
       "Mengkaji dan membandingkan performa algoritma Support Vector Machine (SVM) dan Logistic Regression dalam mengklasifikasikan sentimen komentar YouTube terkait Menteri Keuangan.",
-    image: "../../public/img/porto3.png",
+    image: "/img/porto3.png",
     techStack: ["Microsoft Word", "Python", "Google Colabs"],
     githubUrl: "#",
     liveUrl: "https://ejurnal.stmik-budidarma.ac.id/index.php/JSON/article/view/9632/4444",
